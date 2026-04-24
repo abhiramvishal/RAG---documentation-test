@@ -1,0 +1,103 @@
+ACME DataSync Pro - Product Documentation
+Version 3.2 | Released March 2025
+
+== OVERVIEW ==
+
+ACME DataSync Pro is an enterprise data synchronisation platform that enables real-time data replication across multiple databases, cloud storage providers, and SaaS applications. It supports both on-premise and cloud deployments.
+
+Key Features:
+- Real-time bidirectional sync between 40+ data sources
+- Conflict resolution with configurable merge strategies
+- End-to-end encryption (AES-256) for data in transit and at rest
+- REST API and webhook support for custom integrations
+- Automated schema migration and data transformation
+- Built-in monitoring dashboard with alerting
+
+== SYSTEM REQUIREMENTS ==
+
+Minimum Requirements:
+- CPU: 4 cores (x86_64)
+- RAM: 8 GB
+- Storage: 50 GB SSD
+- OS: Ubuntu 20.04+, CentOS 8+, Windows Server 2019+
+- Network: 100 Mbps
+
+Recommended for Production:
+- CPU: 8+ cores
+- RAM: 32 GB
+- Storage: 500 GB NVMe SSD
+- Network: 1 Gbps
+- Load balancer for high-availability deployments
+
+== INSTALLATION ==
+
+Step 1: Download the installer from portal.acmecorp.com/downloads
+Step 2: Run the installation script:
+  $ chmod +x install.sh
+  $ sudo ./install.sh --accept-license
+Step 3: Configure the database connection in /etc/datasync/config.yaml
+Step 4: Start the service:
+  $ sudo systemctl start datasync
+  $ sudo systemctl enable datasync
+Step 5: Access the dashboard at https://localhost:8443
+
+== SUPPORTED DATA SOURCES ==
+
+Databases: PostgreSQL, MySQL, MongoDB, SQL Server, Oracle, Redis, Elasticsearch, DynamoDB, Cassandra, CockroachDB
+Cloud Storage: AWS S3, Google Cloud Storage, Azure Blob Storage, Backblaze B2
+SaaS: Salesforce, HubSpot, Shopify, Stripe, QuickBooks, Xero
+File Formats: CSV, JSON, Parquet, Avro, XML
+
+== API REFERENCE ==
+
+Base URL: https://your-server:8443/api/v1
+
+Authentication: Bearer token via /api/v1/auth/token
+Rate Limit: 1000 requests per minute per API key
+
+Endpoints:
+- GET /sync/status - Returns current sync status for all configured jobs
+- POST /sync/start - Trigger a manual sync for a specific job
+- POST /sync/stop - Stop a running sync job
+- GET /sources - List all configured data sources
+- POST /sources - Add a new data source
+- DELETE /sources/{id} - Remove a data source
+- GET /logs - Retrieve sync logs with optional filters
+- GET /health - Health check endpoint
+
+== PRICING ==
+
+Starter Plan ($49/month):
+- Up to 5 data sources
+- 100,000 records/month
+- Email support
+- Community forum access
+
+Professional Plan ($199/month):
+- Up to 20 data sources
+- 1,000,000 records/month
+- Priority email and chat support
+- Custom transformations
+- Webhook notifications
+
+Enterprise Plan (Custom pricing):
+- Unlimited data sources
+- Unlimited records
+- 24/7 dedicated support
+- On-premise deployment option
+- Custom SLA
+- SSO and RBAC
+
+== TROUBLESHOOTING ==
+
+Problem: Sync job fails with "Connection Timeout"
+Solution: Check network connectivity to the data source. Ensure firewall rules allow outbound connections on the required ports. Increase the timeout value in config.yaml under sync.timeout (default: 30 seconds).
+
+Problem: High memory usage during large syncs
+Solution: Reduce the batch size in config.yaml under sync.batch_size (default: 10000). For tables with more than 10 million rows, enable incremental sync mode.
+
+Problem: Data conflicts during bidirectional sync
+Solution: Configure conflict resolution strategy in the job settings. Options are: "last_write_wins" (default), "source_priority", "manual_review". For critical data, use "manual_review" to inspect conflicts in the dashboard before applying.
+
+Problem: Dashboard not loading
+Solution: Check that the datasync service is running. Verify port 8443 is not blocked. Clear browser cache and try again. Check /var/log/datasync/dashboard.log for errors.

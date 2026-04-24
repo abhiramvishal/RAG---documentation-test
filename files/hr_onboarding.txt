@@ -1,0 +1,68 @@
+ACME Corp - Employee Onboarding Guide
+Human Resources Department | 2025 Edition
+
+== WELCOME ==
+
+Welcome to ACME Corp! This guide covers everything you need to know during your first 90 days.
+
+== FIRST DAY CHECKLIST ==
+
+1. Arrive at reception by 9:00 AM. Your manager or a HR representative will meet you.
+2. Collect your employee badge from Security (Level 1, Room 102).
+3. IT Setup: Visit the IT Help Desk (Level 2, Room 205) to collect your laptop and set up your accounts. You will receive:
+   - Company laptop (MacBook Pro or ThinkPad, based on role)
+   - Email account (firstname.lastname@acmecorp.com)
+   - Slack workspace access
+   - VPN credentials
+   - Access to internal tools (Jira, Confluence, GitHub)
+4. Complete mandatory compliance training modules on the Learning Portal (learning.acmecorp.com). These must be finished within your first week:
+   - Workplace Health & Safety (45 minutes)
+   - Information Security Awareness (30 minutes)
+   - Code of Conduct (20 minutes)
+   - Anti-Harassment Policy (25 minutes)
+
+== LEAVE POLICY ==
+
+Annual Leave: 20 days per year (accrues fortnightly). Can be taken after completing 3 months of employment. Up to 5 days can be carried over to the next year.
+
+Sick Leave: 10 days per year. A medical certificate is required for absences of 2 or more consecutive days.
+
+Personal/Carer's Leave: 2 days per year for personal emergencies or caring for an immediate family member.
+
+Parental Leave: 16 weeks paid parental leave for the primary carer. 4 weeks paid leave for the secondary carer. Eligibility after 12 months of continuous employment.
+
+Public Holidays: All Australian national public holidays plus the relevant state public holidays for your office location.
+
+Study Leave: Up to 5 days per year for approved study or professional development, available after 6 months of employment.
+
+== BENEFITS ==
+
+Health Insurance: ACME Corp provides a health insurance subsidy of $150/month through our partner, Medibank. Enrollment details will be emailed to you during your first week.
+
+Superannuation: Employer contribution of 11.5% (above the statutory minimum). Paid into your nominated super fund.
+
+Professional Development: Annual budget of $2,000 per employee for courses, conferences, and certifications. Submit requests through your manager for approval.
+
+Employee Assistance Program (EAP): Free confidential counselling service available 24/7 through LifeWorks. Call 1800-123-456 or visit eap.acmecorp.com.
+
+Gym Membership: 50% subsidy on gym memberships up to $50/month. Submit receipts through the expense system.
+
+Remote Work: Hybrid work model with minimum 2 days in office per week. Full remote arrangements available for roles designated as remote-eligible, subject to manager approval.
+
+== PERFORMANCE REVIEWS ==
+
+Probation Review: At 3 months and 6 months during your probation period.
+Annual Review: Conducted in November each year.
+360 Feedback: Available for all employees at Senior level and above.
+
+Performance ratings: Exceeds Expectations, Meets Expectations, Developing, Below Expectations.
+
+Salary reviews are conducted annually in December, effective January 1st. Increases are based on individual performance, team performance, and company financial results.
+
+== KEY CONTACTS ==
+
+HR General Enquiries: hr@acmecorp.com
+Payroll: payroll@acmecorp.com
+IT Help Desk: ithelp@acmecorp.com or ext. 2205
+Facilities: facilities@acmecorp.com
+Employee Assistance: 1800-123-456
